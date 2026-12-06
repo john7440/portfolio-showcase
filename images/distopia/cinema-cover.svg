@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 520">
+  <defs>
+    <radialGradient id="sky" cx=".5" cy=".47" r=".68">
+      <stop stop-color="#30444a"/>
+      <stop offset="1" stop-color="#121e2a"/>
+    </radialGradient>
+    <linearGradient id="stone" x2="0" y2="1">
+      <stop stop-color="#57706b"/>
+      <stop offset="1" stop-color="#223c3d"/>
+    </linearGradient>
+    <linearGradient id="tower" x2="0" y2="1">
+      <stop stop-color="#7b8c78"/>
+      <stop offset="1" stop-color="#364e46"/>
+    </linearGradient>
+    <linearGradient id="brass" x2="0" y2="1">
+      <stop stop-color="#f9e8b1"/>
+      <stop offset=".52" stop-color="#d9ad65"/>
+      <stop offset="1" stop-color="#957044"/>
+    </linearGradient>
+    <linearGradient id="glass" x2=".25" y2="1">
+      <stop stop-color="#f6dda0"/>
+      <stop offset=".47" stop-color="#d5a35c"/>
+      <stop offset="1" stop-color="#825a38"/>
+    </linearGradient>
+    <linearGradient id="glass-reflection" x2="1" y2="1">
+      <stop stop-color="#fff0bc" stop-opacity=".6"/>
+      <stop offset="1" stop-color="#fff0bc" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="spill">
+      <stop stop-color="#edbd78" stop-opacity=".37"/>
+      <stop offset="1" stop-color="#edbd78" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="bulbs" width="14" height="8" patternUnits="userSpaceOnUse">
+      <circle cx="7" cy="4" r="1.5" fill="#ffedba"/>
+    </pattern>
+  </defs>
+
+  <path fill="url(#sky)" d="M0 0h520v520H0z"/>
+  <g fill="none" stroke="#bcaa82" opacity=".24">
+    <path d="M59 178h25v-37h23m306 0h23v37h25M59 356v30h23m356 0h23v-30"/>
+    <circle cx="260" cy="217" r="148"/>
+    <circle cx="260" cy="217" r="157" stroke-dasharray="2 7"/>
+  </g>
+  <g fill="#e2bd7e">
+    <path opacity=".7" d="M118 124l3 7 7 3-7 3-3 7-3-7-7-3 7-3zm284 0 3 7 7 3-7 3-3 7-3-7-7-3 7-3z"/>
+    <path opacity=".45" d="m77 235 2 5 5 2-5 2-2 5-2-5-5-2 5-2zm366 0 2 5 5 2-5 2-2 5-2-5-5-2 5-2z"/>
+    <circle cx="156" cy="103" r="1.5" opacity=".6"/>
+    <circle cx="364" cy="103" r="1.5" opacity=".6"/>
+  </g>
+
+  <ellipse cx="260" cy="420" rx="202" ry="35" fill="url(#spill)"/>
+  <path d="M105 399h310l29 12H76z" fill="#26363a"/>
+  <path d="M123 397h274l20 10H103z" fill="#9c8c6e"/>
+  <path d="M103 407h314v5H103z" fill="#465051"/>
+
+  <!-- Stepped masonry silhouette and fluted central tower -->
+  <path d="M111 399V178h31v-13h47v-20h20v-22h16v-18h17V91h36v14h17v18h16v22h20v20h47v13h31v221z" fill="#15262c" transform="translate(0 4)"/>
+  <path d="M118 397V180h28v-14h48v-20h19v-22h16v-18h16V93h30v13h16v18h16v22h19v20h48v14h28v217z" fill="url(#stone)" stroke="#171f23" stroke-width="3"/>
+  <path d="M194 229v-83h19v-22h16v-18h16V93h30v13h16v18h16v22h19v83z" fill="url(#tower)"/>
+  <path d="M119 181h29v-14h46v-20h20v-22h16v-18h16V94h28v13h16v18h16v22h20v20h46v14h29" fill="none" stroke="#c4a76d" stroke-width="2"/>
+  <path d="M212 156v70m8-87v87m9-96v96m9-111v111m44-111v111m9-96v96m9-87v87m8-70v70" fill="none" stroke="#d1b27c" stroke-width="2" opacity=".7"/>
+  <path d="M124 190h63m146 0h63M124 202h63m146 0h63M124 214h63m146 0h63" fill="none" stroke="#aac0a2" opacity=".44"/>
+  <path d="m260 118 10 13-10 13-10-13zm0 38 13 15-13 15-13-15zm0 43 9 10-9 10-9-10z" fill="#233a3d" stroke="#e2c18a" stroke-width="1.5"/>
+  <path d="M260 144v12m0 30v13" stroke="#e2c18a" stroke-width="1.5"/>
+
+  <!-- Glazed lobby and display cases -->
+  <path d="M119 285h282v111H119z" fill="#253b3c"/>
+  <path d="M119 294h282m-282 93h282" fill="none" stroke="#c5a875" opacity=".52"/>
+  <path d="M192 395V304l12-9h112l12 9v91z" fill="#162a2d" stroke="#957c58" stroke-width="3"/>
+  <path d="M203 392v-82l5-4h104l5 4v82z" fill="url(#glass)"/>
+  <path d="m204 312 88-6-88 60zm65 80 48-33v33z" fill="url(#glass-reflection)"/>
+  <path d="M201 325h118m-88 0v68m29-88v88m29-68v68" fill="none" stroke="#3f3b2e" stroke-width="3"/>
+  <path d="M252 359v10m16-10v10" fill="none" stroke="#f5d998" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M196 394h128l12 7H184zm-16 8h160l13 6H167z" fill="#b5a07d" stroke="#47504b" stroke-width="1.5"/>
+  <g stroke="#b08b54" stroke-width="2">
+    <rect x="137" y="311" width="34" height="58" rx="1" fill="#131f26"/>
+    <rect x="349" y="311" width="34" height="58" rx="1" fill="#131f26"/>
+  </g>
+  <path d="M142 317h24v46h-24z" fill="#b47c4a"/>
+  <path d="m144 348 20-17v19l-20 8z" fill="#383f42"/>
+  <circle cx="154" cy="332" r="6" fill="#f2d295"/>
+  <path d="M145 359h18" stroke="#f2d295"/>
+  <path d="M354 317h24v46h-24z" fill="#556d61"/>
+  <path d="m366 323 9 21-9 10-9-10zm-8 36h16" fill="none" stroke="#e6c68a" stroke-width="1.5"/>
+  <path d="M124 298v85m272-85v85m-218-85v85m164-85v85" stroke="#779084" opacity=".63"/>
+
+  <!-- Projecting illuminated marquee -->
+  <path d="M99 238l21-15h280l21 15v47l-21 15H120l-21-15z" fill="#101f28" opacity=".58" transform="translate(0 5)"/>
+  <path d="M99 238l21-15h280l21 15v43l-21 15H120l-21-15z" fill="#433d31" stroke="#b5925d" stroke-width="1.5"/>
+  <path d="m99 281 21 15h280l21-15z" fill="url(#brass)"/>
+  <path d="M105 238h310v43H105z" fill="#192d32" stroke="url(#brass)" stroke-width="3"/>
+  <path d="M108 242h304v35H108z" fill="none" stroke="#b69868" opacity=".65"/>
+  <path d="M119 226h282v8H119zm0 57h282v8H119z" fill="url(#bulbs)"/>
+  <path d="m125 259 8-5 8 5-8 5zm254 0 8-5 8 5-8 5z" fill="#e6be79"/>
+  <text x="262" y="270" fill="#f8dfa5" font-family="Georgia, serif" font-size="30" font-weight="bold" letter-spacing="5" text-anchor="middle">DISTOPIA</text>
+
+  <path d="M139 420h57m128 0h57m-242 7h19m204 0h19" fill="none" stroke="#e0bc84" opacity=".34" stroke-linecap="round"/>
+</svg>
