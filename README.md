@@ -22,7 +22,7 @@ Un portfolio interactif à bord d’un train à vapeur, à travers une vallée a
 
 ## Sous le capot
 
-Le site est réalisé avec **Astro**, **React**, **three.js** (via React Three Fiber) et **GSAP**. Le paysage, le train et les gares sont entièrement générés en code, sans modèle 3D téléchargé, et le son du train est synthétisé dans le navigateur. Le rendu s’adapte à l’appareil : 60 images par seconde au plus sur ordinateur, 30 images par seconde régulières sur téléphone et tablette.
+Le site est réalisé avec **Astro**, **React**, **three.js** (via React Three Fiber) et **GSAP**. Le paysage, le train et les gares sont entièrement générés en code, sans modèle 3D téléchargé, et le son du train est synthétisé dans le navigateur. Le rendu s’adapte à l’appareil : 60 images par seconde au plus sur ordinateur, 30 images par seconde régulières sur téléphone et tablette. Un ordinateur modeste passe automatiquement en mode léger, avec des ombres simplifiées, et le site s’en souvient à la visite suivante.
 
 Le [wiki](https://github.com/john7440/portfolio-showcase/wiki) explique en détail les technologies, le fonctionnement du voyage, la scène 3D, les performances et l’accessibilité.
 
