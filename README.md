@@ -4,7 +4,7 @@
 
 Un portfolio interactif à bord d’un train à vapeur, à travers une vallée alpine enneigée. Le train s’arrête à une gare par projet : faites défiler la page, lancez la promenade automatique ou choisissez directement une escale.
 
-![Le train à vapeur sur le viaduc enneigé, au départ du voyage](images/viaduct-opening.webp)
+![Le train à vapeur sur le viaduc enneigé, devant le village et la forêt](images/readme-viaduct.webp)
 
 ## Les escales
 
