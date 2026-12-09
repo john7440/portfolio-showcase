@@ -46,4 +46,5 @@ La fiche montre six captures de l’interface Distopia, réalisées sur une inst
 ## Captures des autres escales
 
 - Tartiflette Express : captures de la [vitrine du jeu](https://github.com/john7440/tartiflette-express-pages).
+- Carnet de rando : captures de la [vitrine Carnet de rando](https://github.com/john7440/carnet-de-rando).
 - Refuge LMS : captures de démonstration de la [vitrine Refuge LMS](https://github.com/john7440/refuge-lms-showcase).
