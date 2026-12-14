@@ -1,6 +1,8 @@
 # Au fil des projets — Maier Jonathan
 
-**[Embarquer dans le portfolio](https://john7440.github.io/portfolio-showcase/)** · [English version](https://john7440.github.io/portfolio-showcase/en/) · [Comment ça marche](https://github.com/john7440/portfolio-showcase/wiki) · [Crédits](CREDITS.md)
+**Français** · [English](README.en.md)
+
+**[Embarquer dans le portfolio](https://john7440.github.io/portfolio-showcase/)** · [Comment ça marche](https://github.com/john7440/portfolio-showcase/wiki) · [Crédits](CREDITS.md)
 
 Un portfolio interactif à bord d’un train à vapeur, de nuit, à travers une vallée alpine enneigée. Le train s’arrête à une gare par projet : faites défiler la page, partez pour la promenade automatique ou choisissez directement une escale.
 
